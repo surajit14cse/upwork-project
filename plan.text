@@ -1,0 +1,70 @@
+This job description is a classic call for a "Brand-First" website. Since leadership coaching relies heavily on **authority, trust, and personal connection**, the development plan needs to prioritize professional aesthetics and clear "call-to-action" (CTA) paths.
+
+Here is a comprehensive development plan to take this project from concept to launch.
+
+---
+
+## 1. Project Discovery & Brand Strategy
+
+Before writing a single line of code, we need to define the "vibe" of the leadership brand.
+
+* **Target Audience:** Are we coaching C-suite executives at Fortune 500s or startup founders? (This dictates the design language).
+* **Unique Selling Proposition (USP):** What is the core philosophy? (e.g., Emotional Intelligence, Radical Candor, Agile Leadership).
+* **Sitemap Planning:** * **Home:** The "Hook"—value proposition and immediate trust signals.
+* **Services:** Tiered coaching packages (1-on-1, Group, Workshops).
+* **Philosophy/About:** The story behind the coach.
+* **Testimonials/Case Studies:** Social proof.
+* **Blog/Insights:** Thought leadership to boost SEO.
+* **Contact:** Booking/Inquiry form.
+
+
+
+## 2. Technical Stack Recommendation
+
+For a coaching site that needs to be high-converting and easy to update, I recommend:
+
+| Component | Recommendation | Why? |
+| --- | --- | --- |
+| **Platform** | **WordPress** or **Webflow** | Best for SEO and professional design flexibility. |
+| **Scheduling** | **Calendly** or **Acuity** | Essential for "easy-to-navigate" booking. |
+| **Hosting** | **SiteGround** or **Vercel** | Fast load times (crucial for conversion). |
+| **Analytics** | **Google Analytics 4** | To track where leads are coming from. |
+
+---
+
+## 3. Design & User Experience (UX)
+
+Leadership coaching requires a balance of **sophistication** and **accessibility**.
+
+* **Visual Language:** Use a refined color palette (Navy, Charcoal, Forest Green, or Gold) and high-quality professional photography. Avoid generic "handshake" stock photos.
+* **The "High-Converting" Framework:**
+* **Above the Fold:** A clear headline + a "Book a Discovery Call" button.
+* **The Social Proof Bar:** Logos of companies coached or media mentions.
+* **Frictionless Forms:** Minimize fields in contact forms to increase completion rates.
+
+
+* **Mobile-First:** Ensure the site looks impeccable on iPhones, as many executives browse on the go.
+
+## 4. Development Phases
+
+1. **Wireframing:** Low-fidelity blueprints of the layout.
+2. **UI Design:** High-fidelity mockups with colors, fonts, and imagery.
+3. **Development:** Building the site, ensuring clean code and fast performance.
+4. **Integration:** Connecting the email marketing tool (e.g., Mailchimp) and scheduling software.
+5. **SEO Setup:** Optimizing meta tags for keywords like "Executive Leadership Coach."
+
+---
+
+## 5. Launch & Maintenance
+
+* **QA Testing:** Testing all buttons, forms, and links across different browsers.
+* **Handover:** A 30-minute training session for your team to manage blog posts and text updates.
+* **Ongoing Support:** Monthly security updates and performance check-ups.
+
+---
+
+### Why this works
+
+This plan focuses on **conversion** rather than just "looking pretty." By integrating a booking system directly into a professional design, we remove the friction between a potential client being interested and them actually getting on your calendar.
+
+**Would you like me to draft a list of specific interview questions you can use to vet developers for this project?**
